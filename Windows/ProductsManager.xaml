@@ -1,0 +1,24 @@
+﻿<Window x:Class="App_dem.Windows.ProductsManager"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Товары менеджера" Height="600" Width="900" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="10">
+                <TextBox x:Name="txtSearchText" Width="200" Margin="5"/>
+                <ComboBox x:Name="cmbSuppliers" Width="200" Margin="5"/>
+                <Button Content="Добавить" Width="120" Margin="5" Click="btnAdd_Click"/>
+                <Button Content="Редактировать" Width="120" Margin="5" Click="btnEdit_Click"/>
+                <Button Content="Выход" Width="100" Margin="5" Click="btnExitUser_Click"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="10">
+                <RadioButton Content="А-Я" Checked="RadioButton_Checked" Margin="5"/>
+                <RadioButton Content="Я-А" Checked="RadioButton_Checked" Margin="5"/>
+            </StackPanel>
+
+            <ListBox x:Name="icProducts" Margin="10" DisplayMemberPath="Наименование" Height="400"/>
+            <TextBlock x:Name="txtCurrentUser" Margin="10"/>
+        </StackPanel>
+    </Grid>
+</Window>
